@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Selamat Ulang Tahun Ibu</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(120deg, #f5f5f5, #eaeaea);
+      font-family: "Segoe UI", sans-serif;
+      overflow: hidden;
+      color: #444;
+    }.card {
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  text-align: center;
+  animation: fadeIn 2s ease;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+/* Cake */
+.cake {
+  margin: 30px auto 20px;
+  position: relative;
+  width: 160px;
+  height: 120px;
+}
+
+.layer {
+  position: absolute;
+  width: 100%;
+  height: 35px;
+  background: #d8cfc4;
+  border-radius: 12px;
+  left: 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+.layer.middle {
+  top: 40px;
+  width: 130px;
+  left: 15px;
+  background: #cfc6bb;
+  animation-delay: .2s;
+}
+
+.layer.top {
+  top: 75px;
+  width: 100px;
+  left: 30px;
+  background: #c6bdb3;
+  animation-delay: .4s;
+}
+
+.candle {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 25px;
+  background: #999;
+  border-radius: 5px;
+}
+
+.flame {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 18px;
+  background: #f1c27d;
+  border-radius: 50% 50% 50% 50%;
+  animation: flicker 1s infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes flicker {
+  0% { transform: translateX(-50%) scale(1); opacity: .9; }
+  50% { transform: translateX(-50%) scale(1.1); opacity: 1; }
+  100% { transform: translateX(-50%) scale(1); opacity: .9; }
+}
+
+  </style>
+</head>
+<body>  <div class="card">
+    <div class="intro">
+      <p class="letter">
+        Ya Allah, panjangkanlah umur ibu kami dalam kesehatan dan kebaikan. 
+        Limpahkan rezeki yang halal dan berkah, kuatkan hatinya, tenangkan jiwanya, 
+        dan kabulkan setiap doa baik yang ia panjatkan. 
+        Jadikan kami anak-anak yang berbakti dan mampu membahagiakannya. Aamiin.
+      </p>
+    </div><h1>Selamat Ulang Tahun, Ibu desrie ekowati 🤍</h1>
+
+<div class="cake">
+  <div class="candle">
+    <div class="flame"></div>
+  </div>
+  <div class="layer base"></div>
+  <div class="layer middle"></div>
+  <div class="layer top"></div>
+  <div class="plate"></div>
+</div>
+
+<p>
+  Terima kasih atas cinta yang tak pernah lelah, doa yang selalu menyertai, 
+  dan pengorbanan yang tidak terhitung. 
+  Kami sangat mencintaimu, Ibu.
+</p>
+
+  </div></body>
+</html>
